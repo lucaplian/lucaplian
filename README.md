@@ -216,11 +216,6 @@ Taught Linux CLI basics and presented introductory AI topics to high-school stud
 
 ---
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/lucaplian/lucaplian/output/snake.svg" />
-
-</div>
 
 <div align="center"> <img src="./footer.svg" width="100%" /> </div>
 
