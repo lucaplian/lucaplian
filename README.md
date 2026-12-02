@@ -208,11 +208,6 @@ Taught Linux CLI basics and presented introductory AI topics to high-school stud
 
 <img src="https://streak-stats.demolab.com/?user=lucaplian&theme=tokyonight&hide_border=true" />
 
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lucaplian&theme=react-dark&hide_border=true" />
-
-</div>
 
 ---
 
