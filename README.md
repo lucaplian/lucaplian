@@ -222,8 +222,6 @@ Taught Linux CLI basics and presented introductory AI topics to high-school stud
 
 </div>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
+<div align="center"> <img src="./footer.svg" width="100%" /> </div>
 
 </div>
