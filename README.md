@@ -148,6 +148,8 @@ Classification of brain hemorrhages from real CT scans (DICOM) with ResNet18.
 | [GlobalWaves-Project](https://github.com/lucaplian/GlobalWaves-Project) | A Spotify clone in Java (OOP) |
 | [HALITE-TEAM-PROJECT](https://github.com/lucaplian/HALITE-TEAM-PROJECT) | Team bot for Halite, Algorithm Design course |
 | [Router-Dataplane](https://github.com/lucaplian/Router-Dataplane) · [HTTP-client](https://github.com/lucaplian/-HTTP-client) · [TCP-UDP-MessageApp](https://github.com/lucaplian/TCP-UDP-MessageApp) | Networking projects in C, C++ and Python |
+| [Virtual-Memory-Allocator](https://github.com/lucaplian/Virtual-Memory-Allocator) · [Octave-Matrix-program-C](https://github.com/lucaplian/Octave-Matrix-program-C) | Virtual memory allocator and Octave-style matrix operations, both in C |
+| [Weatherapp](https://github.com/lucaplian/Weatherapp) | Weather application in C# with .NET MAUI|
 | [Manual_Thread_Pool](https://github.com/lucaplian/Manual_Thread_Pool) · [Tank-Wars](https://github.com/lucaplian/Tank-Wars) · [SmartThermo](https://github.com/lucaplian/SmartThermo) | Java concurrency, C++ graphics game, C++ smart thermostat |
 
 ---
