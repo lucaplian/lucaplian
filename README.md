@@ -175,7 +175,7 @@ Taught Linux CLI basics and presented introductory AI topics to high-school stud
 
 | Domain     | Technologies                                                                 |
 | ---------- | ---------------------------------------------------------------------------- |
-| Languages  | Python, C, C++, Java, C#, TypeScript / JavaScript, SQL, Rust                 |
+| Languages  | Python, C, C++, Java, C#, TypeScript / JavaScript, SQL                       |
 | AI / LLM   | RAG, LLM tool calling, AI agents, semantic search, DeepSeek API              |
 | ML / DL    | PyTorch, TensorFlow / Keras, scikit-learn, Sentence Transformers, FAISS, OpenCV |
 | Data       | pandas, NumPy, Matplotlib, Seaborn, SDV, OpenDP / SmartNoise                 |
