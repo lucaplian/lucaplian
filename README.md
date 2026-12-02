@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" /> <br>
+<img src="./header.svg" width="100%" /> <br>
 
 <br>
 
