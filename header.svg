@@ -16,5 +16,5 @@
   <path fill="url(#g)" d="M0,0 H1200 V180 C1000,240 800,140 600,185 C400,230 200,150 0,195 Z"/>
   <path fill="url(#g)" opacity=".35" d="M0,0 H1200 V200 C980,150 820,250 600,205 C380,160 200,240 0,210 Z"/>
   <text x="600" y="95" text-anchor="middle" class="t fade">Luca Plian</text>
-  <text x="600" y="140" text-anchor="middle" class="d fade fade2">Applied AI · NLP &amp; · LLM Agents &amp; RAG · Robot Task Planning</text>
+  <text x="600" y="140" text-anchor="middle" class="d fade fade2">Applied AI · NLP · LLM Agents &amp; RAG · Robot Task Planning</text>
 </svg>
