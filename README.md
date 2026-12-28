@@ -186,7 +186,7 @@ Taught Linux CLI basics and presented introductory AI topics to high-school stud
 
 </div>
 
-**Spoken languages:** Romanian (native) · English (C1, IELTS 8.0) · French (A2, working towards B1, plan to take the DELF B1 exam in February)
+**Spoken languages:** Romanian (native) · English (C1, IELTS 8.0) · French (B1, plan to take the DELF B1 exam in February)
 
 ---
 
